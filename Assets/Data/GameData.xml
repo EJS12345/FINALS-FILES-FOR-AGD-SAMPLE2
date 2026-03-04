@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<gamedata>
+
+	<StartingBalance>50</StartingBalance>
+
+	<store>
+		<name>Coffee Shop</name>
+		<BaseStoreCost>4.52</BaseStoreCost>
+		<BaseStoreProfit>0.5</BaseStoreProfit>
+		<StoreTimer>5.11</StoreTimer>
+		<image>coffee</image>
+		<StoreMultiplier>1.1</StoreMultiplier>
+		<StoreTimerDivision>20</StoreTimerDivision>
+		<StoreCount>1</StoreCount>
+	</store>
+
+	<store>
+		<name>Salon Parlor</name>
+		<BaseStoreCost>5</BaseStoreCost>
+		<BaseStoreProfit>2</BaseStoreProfit>
+		<StoreTimer>12</StoreTimer>
+		<image>salon</image>
+		<StoreMultiplier>1.15</StoreMultiplier>
+		<StoreTimerDivision>25</StoreTimerDivision>
+		<StoreCount>0</StoreCount>
+	</store>
+
+	<store>
+		<name>Supermarket</name>
+		<BaseStoreCost>25</BaseStoreCost>
+		<BaseStoreProfit>8</BaseStoreProfit>
+		<StoreTimer>18</StoreTimer>
+		<image>supermarket</image>
+		<StoreMultiplier>1.2</StoreMultiplier>
+		<StoreTimerDivision>30</StoreTimerDivision>
+		<StoreCount>0</StoreCount>
+	</store>
+
+	<store>
+		<name>3 Star Hotel</name>
+		<BaseStoreCost>150</BaseStoreCost>
+		<BaseStoreProfit>40</BaseStoreProfit>
+		<StoreTimer>30</StoreTimer>
+		<image>hotel</image>
+		<StoreMultiplier>1.25</StoreMultiplier>
+		<StoreTimerDivision>35</StoreTimerDivision>
+		<StoreCount>0</StoreCount>
+	</store>
+
+	<store>
+		<name>Car Wash Branch</name>
+		<BaseStoreCost>600</BaseStoreCost>
+		<BaseStoreProfit>120</BaseStoreProfit>
+		<StoreTimer>45</StoreTimer>
+		<image>carwash</image>
+		<StoreMultiplier>1.3</StoreMultiplier>
+		<StoreTimerDivision>40</StoreTimerDivision>
+		<StoreCount>0</StoreCount>
+	</store>
+
+	<store>
+		<name>City Bank</name>
+		<BaseStoreCost>2500</BaseStoreCost>
+		<BaseStoreProfit>500</BaseStoreProfit>
+		<StoreTimer>60</StoreTimer>
+		<image>bank</image>
+		<StoreMultiplier>1.35</StoreMultiplier>
+		<StoreTimerDivision>50</StoreTimerDivision>
+		<StoreCount>0</StoreCount>
+	</store>
+
+</gamedata>
